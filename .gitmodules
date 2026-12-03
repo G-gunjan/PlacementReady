@@ -1,0 +1,9 @@
+[submodule "frontend"]
+	path = frontend
+	url = https://github.com/G-gunjan/frontend.git
+[submodule "ML-model"]
+	path = ML-model
+	url = https://github.com/G-gunjan/ML-model.git
+[submodule "backend"]
+	path = backend
+	url = https://github.com/G-gunjan/backend.git
